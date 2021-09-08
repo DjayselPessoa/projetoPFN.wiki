@@ -29,6 +29,3 @@ Most of these csv subjects I found scattered around the internet in responses on
 Over time I will add more subjects and other ways to interact with the application. In more advanced versions will probably be implemented the graphics making the program more attractive.
 
 If you get any ideas, fork and request a pull request so we can discuss them.
-
-Se lhe surgir qualquer idéia faça um fork e solicite um pull request que iremos discutir suas ideias. 
-
